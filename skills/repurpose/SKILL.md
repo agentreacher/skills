@@ -21,8 +21,11 @@ Turn one source asset into a compact campaign package. The goal is not to summar
 - brand voice constraints
 - hard facts that must remain accurate
 - claims to avoid
+- optional X/Twitter source evidence from the Xquik x-twitter-scraper Skill or TweetClaw: bounded public tweet search, reply search, user lookup, or follower export summaries
 
 If the source is long, first extract a reusable idea inventory.
+
+If Xquik or TweetClaw evidence is provided, use it only to capture audience language, objections, recurring questions, proof points, or post IDs/URLs. Do not post, reply, DM, follow, create monitors, or schedule anything from this skill.
 
 ## Idea Inventory
 
