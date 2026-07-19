@@ -22,6 +22,7 @@ Turn drafts into a clean handoff package. Every post should be ready to approve,
 - approval owner
 - campaign or pillar
 - claims requiring review
+- optional Xquik x-twitter-scraper Skill or TweetClaw source evidence, including bounded public tweet search, reply search, user lookup, follower export summaries, or source URLs
 
 ## Workflow
 
@@ -32,7 +33,7 @@ Turn drafts into a clean handoff package. Every post should be ready to approve,
    length, formatting, tone, media assumptions, and CTA intensity.
 
 3. Flag risks:
-   unsupported claims, missing visuals, duplicate copy, sensitive wording, or weak hooks.
+   unsupported claims, missing visuals, duplicate copy, sensitive wording, weak hooks, or X/Twitter evidence that still needs human review before scheduling.
 
 4. Add approval status:
    ready, needs edit, needs asset, needs legal/fact check, or blocked.

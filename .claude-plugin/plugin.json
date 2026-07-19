@@ -1,12 +1,12 @@
 {
   "name": "agentreacher-skills",
   "skills": [
-    "./skills/social-media/viral-hooks",
-    "./skills/social-media/repurpose",
-    "./skills/strategy/positioning",
-    "./skills/planning/calendar-builder",
-    "./skills/planning/content-pillars",
-    "./skills/planning/cadence-planner",
-    "./skills/planning/post-packager"
+    "./skills/viral-hooks",
+    "./skills/repurpose",
+    "./skills/positioning",
+    "./skills/calendar-builder",
+    "./skills/content-pillars",
+    "./skills/cadence-planner",
+    "./skills/post-packager"
   ]
 }

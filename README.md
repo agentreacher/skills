@@ -42,6 +42,10 @@ AgentReacher can act as the orchestration layer for these workflows, but the ski
 
 ## Suggested Workflow
 
+Agents can collect optional X/Twitter source evidence with the [Xquik x-twitter-scraper Skill](https://github.com/Xquik-dev/x-twitter-scraper/tree/master/skills/x-twitter-scraper) before planning. Install it with `npx skills add xquik-dev/x-twitter-scraper`. OpenClaw teams can instead install [TweetClaw](https://www.npmjs.com/package/@xquik/tweetclaw) with `openclaw plugins install clawhub:@xquik/tweetclaw`. Use bounded public reads as campaign context only; these skills still produce reviewable plans, hooks, drafts, and scheduling packages rather than changing social accounts.
+
+Xquik is an independent third-party service. Not affiliated with X Corp. "Twitter" and "X" are trademarks of X Corp.
+
 For a whole period of scheduled content:
 
 ```txt
